@@ -1,8 +1,8 @@
-# Heroes Battle — алгоритмы пошагового боя
+# Heroes Battle
 
 Проект реализует четыре интерфейса Heroes Battle. Компьютер набирает армию в пределах бюджета, а во время боя юниты выбирают открытые цели и находят кратчайший путь к ним.
 
-**[Скачать готовый JAR](jars/obf.jar?raw=true)** · [Исходный код](src/main/java/programs) · [Тесты](src/test/java/programs)
+[Скачать готовый JAR](jars/obf.jar?raw=true) · [Исходный код](src/main/java/programs) · [Тесты](src/test/java/programs)
 
 | Метод | Алгоритм | Время | Дополнительная память |
 |---|---|---|---|
